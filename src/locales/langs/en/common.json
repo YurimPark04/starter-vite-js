@@ -1,0 +1,19 @@
+{
+    "demo": {
+        "lang": "English",
+        "description": "The starting point for your next project is based on MUI. Easy customization helps you build apps faster and better."
+    },
+    "welcome-message": "Welcome 👋",
+    "sign-in-message": "Sign in to your account",
+    "id-label": "ID",
+    "pwd-label": "password",
+    "sign-in-button-message": "Sign in",
+    "settings": "Settings",
+    "dark_mode": "Dark Mode",
+    "contrast": "Contrast",
+    "compact": "Compact",
+    "right_to_left": "Right to Left",
+    "settings_nav": "Nav",
+    "settings_nav_layout": "Layout",
+    "settings_nav_color": "Color"
+}

@@ -1,0 +1,19 @@
+{
+    "demo": {
+        "lang": "Korean",
+        "description": "다음 프로젝트의 시작점은 MUI를 기반으로 합니다. 쉬운 커스터마이징으로 앱을 더 빠르고 더 좋게 만드세요."
+    },
+    "welcome-message": "환영합니다! 👋",
+    "sign-in-message": "계정을 통해 로그인하세요",
+    "id-label": "아이디",
+    "pwd-label": "패스워드",
+    "sign-in-button-message": "로그인",
+    "settings": "설정",
+    "dark_mode": "다크 모드",
+    "contrast": "대비",
+    "compact": "압축",
+    "right_to_left": "오른쪽에서 왼쪽으로",
+    "settings_nav": "메뉴",
+    "settings_nav_layout": "레이아웃",
+    "settings_nav_color": "색상"
+}
